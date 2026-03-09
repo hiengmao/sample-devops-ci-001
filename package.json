@@ -4,5 +4,8 @@
   "scripts": {
     "test": "node index.test.js",
     "lint": "eslint ."
-  }
+  },
+    "devDependencies": {
+    "eslint": "^7.32.0"
+    }
 }
