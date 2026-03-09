@@ -1,0 +1,8 @@
+{
+  "name": "devops-practice-app",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node index.test.js",
+    "lint": "eslint ."
+  }
+}
