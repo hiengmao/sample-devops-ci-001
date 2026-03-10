@@ -2,10 +2,16 @@
   "name": "devops-practice-app",
   "version": "1.0.0",
   "scripts": {
-    "test": "node index.test.js",
+    "test": "jest",
     "lint": "eslint ."
   },
-    "devDependencies": {
-    "eslint": "^7.32.0"
-    }
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/parser": "^8.56.1",
+    "eslint": "^10.0.3",
+    "eslint-config-google": "^0.14.0",
+    "globals": "^17.4.0",
+    "jest": "^30.3.0"
+  }
 }
